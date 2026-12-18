@@ -1,0 +1,356 @@
+{
+  "numerical": {
+    "Delivery_person_Age": {
+      "label": "Delivery Person Age",
+      "count": 43739,
+      "min": 15.0,
+      "max": 50.0,
+      "mean": 29.57,
+      "median": 30.0,
+      "std": 5.82,
+      "q1": 25.0,
+      "q3": 35.0,
+      "iqr": 10.0,
+      "lo_fence": 10.0,
+      "hi_fence": 50.0,
+      "outliers_low": 0,
+      "outliers_high": 0,
+      "skew": 0.019,
+      "skew_label": "Approximately normal",
+      "hist_counts": [
+        38,
+        4289,
+        8667,
+        6488,
+        8739,
+        6615,
+        8850,
+        0,
+        0,
+        53
+      ],
+      "hist_edges": [
+        15.0,
+        18.5,
+        22.0,
+        25.5,
+        29.0,
+        32.5,
+        36.0,
+        39.5,
+        43.0,
+        46.5,
+        50.0
+      ]
+    },
+    "Delivery_person_Ratings": {
+      "label": "Rider Ratings",
+      "count": 43685,
+      "min": 1.0,
+      "max": 6.0,
+      "mean": 4.63,
+      "median": 4.7,
+      "std": 0.33,
+      "q1": 4.5,
+      "q3": 4.9,
+      "iqr": 0.4,
+      "lo_fence": 3.9,
+      "hi_fence": 5.5,
+      "outliers_low": 1170,
+      "outliers_high": 53,
+      "skew": -2.494,
+      "skew_label": "Left-skewed",
+      "hist_counts": [
+        38,
+        0,
+        0,
+        102,
+        121,
+        1106,
+        6695,
+        31574,
+        3996,
+        53
+      ],
+      "hist_edges": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0
+      ]
+    },
+    "Vehicle_condition": {
+      "label": "Vehicle Condition",
+      "count": 45593,
+      "min": 0.0,
+      "max": 3.0,
+      "mean": 1.02,
+      "median": 1.0,
+      "std": 0.84,
+      "q1": 0.0,
+      "q3": 2.0,
+      "iqr": 2.0,
+      "lo_fence": -3.0,
+      "hi_fence": 5.0,
+      "outliers_low": 0,
+      "outliers_high": 0,
+      "skew": 0.072,
+      "skew_label": "Approximately normal",
+      "hist_counts": [
+        15009,
+        0,
+        0,
+        15030,
+        0,
+        0,
+        15034,
+        0,
+        0,
+        520
+      ],
+      "hist_edges": [
+        0.0,
+        0.3,
+        0.6,
+        0.9,
+        1.2,
+        1.5,
+        1.8,
+        2.1,
+        2.4,
+        2.7,
+        3.0
+      ]
+    },
+    "multiple_deliveries": {
+      "label": "Multiple Deliveries",
+      "count": 44600,
+      "min": 0.0,
+      "max": 3.0,
+      "mean": 0.74,
+      "median": 1.0,
+      "std": 0.57,
+      "q1": 0.0,
+      "q3": 1.0,
+      "iqr": 1.0,
+      "lo_fence": -1.5,
+      "hi_fence": 2.5,
+      "outliers_low": 0,
+      "outliers_high": 361,
+      "skew": 0.325,
+      "skew_label": "Approximately normal",
+      "hist_counts": [
+        14095,
+        0,
+        0,
+        28159,
+        0,
+        0,
+        1985,
+        0,
+        0,
+        361
+      ],
+      "hist_edges": [
+        0.0,
+        0.3,
+        0.6,
+        0.9,
+        1.2,
+        1.5,
+        1.8,
+        2.1,
+        2.4,
+        2.7,
+        3.0
+      ]
+    },
+    "Time_taken(min)": {
+      "label": "Time Taken (min)",
+      "count": 45593,
+      "min": 10.0,
+      "max": 54.0,
+      "mean": 26.29,
+      "median": 26.0,
+      "std": 9.38,
+      "q1": 19.0,
+      "q3": 32.0,
+      "iqr": 13.0,
+      "lo_fence": -0.5,
+      "hi_fence": 51.5,
+      "outliers_low": 0,
+      "outliers_high": 270,
+      "skew": 0.486,
+      "skew_label": "Approximately normal",
+      "hist_counts": [
+        3708,
+        6977,
+        8334,
+        7829,
+        6352,
+        5239,
+        3117,
+        2475,
+        1126,
+        436
+      ],
+      "hist_edges": [
+        10.0,
+        14.4,
+        18.8,
+        23.2,
+        27.6,
+        32.0,
+        36.4,
+        40.8,
+        45.2,
+        49.6,
+        54.0
+      ]
+    }
+  },
+  "categorical": {
+    "Weatherconditions": {
+      "label": "Weather",
+      "values": [
+        "Fog",
+        "Stormy",
+        "Cloudy",
+        "Sandstorms",
+        "Windy",
+        "Sunny",
+        "NaN"
+      ],
+      "counts": [
+        7654,
+        7586,
+        7536,
+        7495,
+        7422,
+        7284,
+        616
+      ],
+      "pct": [
+        16.8,
+        16.6,
+        16.5,
+        16.4,
+        16.3,
+        16.0,
+        1.4
+      ]
+    },
+    "Road_traffic_density": {
+      "label": "Traffic Density",
+      "values": [
+        "Low",
+        "Jam",
+        "Medium",
+        "High",
+        "NaN"
+      ],
+      "counts": [
+        15477,
+        14143,
+        10947,
+        4425,
+        601
+      ],
+      "pct": [
+        33.9,
+        31.0,
+        24.0,
+        9.7,
+        1.3
+      ]
+    },
+    "Type_of_order": {
+      "label": "Order Type",
+      "values": [
+        "Snack",
+        "Meal",
+        "Drinks",
+        "Buffet"
+      ],
+      "counts": [
+        11533,
+        11458,
+        11322,
+        11280
+      ],
+      "pct": [
+        25.3,
+        25.1,
+        24.8,
+        24.7
+      ]
+    },
+    "Type_of_vehicle": {
+      "label": "Vehicle Type",
+      "values": [
+        "motorcycle",
+        "scooter",
+        "electric_scooter",
+        "bicycle"
+      ],
+      "counts": [
+        26435,
+        15276,
+        3814,
+        68
+      ],
+      "pct": [
+        58.0,
+        33.5,
+        8.4,
+        0.1
+      ]
+    },
+    "Festival": {
+      "label": "Festival",
+      "values": [
+        "No",
+        "Yes",
+        "NaN"
+      ],
+      "counts": [
+        44469,
+        896,
+        228
+      ],
+      "pct": [
+        97.5,
+        2.0,
+        0.5
+      ]
+    },
+    "City": {
+      "label": "City",
+      "values": [
+        "Metropolitian",
+        "Urban",
+        "NaN",
+        "Semi-Urban"
+      ],
+      "counts": [
+        34093,
+        10136,
+        1200,
+        164
+      ],
+      "pct": [
+        74.8,
+        22.2,
+        2.6,
+        0.4
+      ]
+    }
+  }
+}

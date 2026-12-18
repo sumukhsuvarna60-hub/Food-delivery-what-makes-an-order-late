@@ -1,0 +1,141 @@
+{
+  "train_shape_before": {
+    "rows": 45593,
+    "cols": 20
+  },
+  "test_shape_before": {
+    "rows": 11399,
+    "cols": 19
+  },
+  "col_whitespace": {},
+  "missing_train": {},
+  "missing_test": {},
+  "train_duplicates": 0,
+  "test_duplicates": 0,
+  "target_raw_samples": [
+    "(min) 24",
+    "(min) 33",
+    "(min) 26",
+    "(min) 21",
+    "(min) 30"
+  ],
+  "target_str_samples": [
+    "(min) 24",
+    "(min) 33",
+    "(min) 26",
+    "(min) 21",
+    "(min) 30",
+    "(min) 26",
+    "(min) 40",
+    "(min) 32",
+    "(min) 34",
+    "(min) 46"
+  ],
+  "target_after_samples": [
+    24.0,
+    33.0,
+    26.0,
+    21.0,
+    30.0
+  ],
+  "whitespace_issues_train": {
+    "ID": 45593,
+    "Delivery_person_ID": 45593,
+    "Delivery_person_Age": 1854,
+    "Delivery_person_Ratings": 1908,
+    "Time_Orderd": 1731,
+    "Road_traffic_density": 45593,
+    "Type_of_order": 45593,
+    "Type_of_vehicle": 45593,
+    "multiple_deliveries": 993,
+    "Festival": 45593,
+    "City": 45593
+  },
+  "nan_strings_train": {
+    "Delivery_person_Age": 1854,
+    "Delivery_person_Ratings": 1908,
+    "Time_Orderd": 1731,
+    "Road_traffic_density": 601,
+    "multiple_deliveries": 993,
+    "Festival": 228,
+    "City": 1200
+  },
+  "numeric_coerce_issues": {
+    "Delivery_person_Age": 1854,
+    "Delivery_person_Ratings": 1908,
+    "multiple_deliveries": 993
+  },
+  "age_range": {
+    "min": 15.0,
+    "max": 50.0
+  },
+  "rating_range": {
+    "min": 1.0,
+    "max": 6.0
+  },
+  "age_outliers_below_18": 38,
+  "rating_above_5": 53,
+  "Restaurant_latitude_range": {
+    "min": -30.9056,
+    "max": 30.9141,
+    "nulls": 0
+  },
+  "Restaurant_longitude_range": {
+    "min": -88.3662,
+    "max": 88.4335,
+    "nulls": 0
+  },
+  "Delivery_location_latitude_range": {
+    "min": 0.01,
+    "max": 31.0541,
+    "nulls": 0
+  },
+  "Delivery_location_longitude_range": {
+    "min": 0.01,
+    "max": 88.5635,
+    "nulls": 0
+  },
+  "unique_Weatherconditions": [
+    "Cloudy",
+    "Fog",
+    "Sandstorms",
+    "Stormy",
+    "Sunny",
+    "Windy"
+  ],
+  "unique_Road_traffic_density": [
+    "High",
+    "Jam",
+    "Low",
+    "Medium"
+  ],
+  "unique_Type_of_order": [
+    "Buffet",
+    "Drinks",
+    "Meal",
+    "Snack"
+  ],
+  "unique_Type_of_vehicle": [
+    "bicycle",
+    "electric_scooter",
+    "motorcycle",
+    "scooter"
+  ],
+  "unique_Festival": [
+    "No",
+    "Yes"
+  ],
+  "unique_City": [
+    "Metropolitian",
+    "Semi-Urban",
+    "Urban"
+  ],
+  "bad_dates": 0,
+  "bad_time_orderd": 1731,
+  "bad_time_picked": 0,
+  "rows_dropped_null_target": 0,
+  "train_shape_after": {
+    "rows": 45593,
+    "cols": 20
+  }
+}
